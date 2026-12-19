@@ -1,5 +1,3 @@
-CLAUDE CODE CLUB · PROMPT PACK
-
 # 10 Proven Memory Prompts
 
 Copy any prompt, fill the [BRACKETS], send. Mined from 500+ hours of top Claude builders.
@@ -93,9 +91,3 @@ A tiny routing index turns a huge knowledge base into a cheap lookup — Claude 
 Scheduled and cloud automations are stateless; a single overwritten status file gives them just enough memory to improve run-over-run without log bloat.
 
 > This task will run on a schedule, and each run starts with a blank slate. Give it a memory trail: have it read last-run.md at the start, do its job, then overwrite last-run.md at the end with the date, what it did, the current state, and any known issues for the next run. Use a single overwritten file, not an append log, so it never bloats. Create last-run.md now.
-
----
-
-**Claude Code Club** · Stage 2 Prompt Pack
-
-10 prompts
