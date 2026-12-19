@@ -1,7 +1,5 @@
 # 10 Proven Memory Prompts
 
-Copy any prompt, fill the [BRACKETS], send. Mined from 500+ hours of top Claude builders.
-
 ## 1. Build a Lean CLAUDE.md
 
 CLAUDE.md is injected into every conversation as a system prompt; a lean, well-structured file directly improves both cost and output quality.
